@@ -359,7 +359,6 @@
     <div class="container">
         <header>
             <h1><i class="fas fa-robot"></i> AI Interviewer</h1>
-            <p>Practice with our intelligent interviewer that provides detailed feedback</p>
         </header>
         <div class="main-content">
             <div class="panel">
@@ -701,7 +700,7 @@
 
             // ✅ Final ending message as requested
             function endInterview() {
-                const conclusion = `Thank you and all, ${userName}! You've completed the interview for the ${currentPosition} position.`;
+                const conclusion = `Thank you ${userName}! You've completed the interview for the ${currentPosition} position.`;
                 addAIMessage(conclusion);
                 userInput.disabled = true;
                 sendBtn.disabled = true;
@@ -783,4 +782,5 @@
         });
     </script>
 </body>
+
 </html>
